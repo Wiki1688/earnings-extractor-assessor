@@ -1,138 +1,132 @@
 {
-  "fetched_at": "2026-12-09T14:04:48+08:00",
+  "fetched_at": "2026-12-10T17:24:31+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-25",
-    "end": "2026-12-09",
+    "start": "2026-11-26",
+    "end": "2026-12-10",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 19,
-  "answered": 19,
+  "requests": 18,
+  "answered": 18,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-25&enddt=2026-12-09",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 176 ms"
+      "detail": "HTTP 200, 59 KB in 483 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-25&enddt=2026-12-09&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10&from=100",
       "ok": true,
-      "detail": "HTTP 200, 28 KB in 115 ms"
+      "detail": "HTTP 200, 35 KB in 1391 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 158 ms"
+      "detail": "HTTP 200, 148 KB in 142 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 81 ms"
+      "detail": "HTTP 200, 1 KB in 93 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 158 ms"
+      "detail": "HTTP 200, 361 KB in 70 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 85 ms"
+      "detail": "HTTP 200, 156 KB in 126 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 43 ms"
+      "detail": "HTTP 200, 1 KB in 44 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 203 ms"
+      "detail": "HTTP 200, 657 KB in 185 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 76 ms"
+      "detail": "HTTP 200, 153 KB in 72 ms"
     },
     {
       "name": "BOX INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526483685/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 32 ms"
+      "detail": "HTTP 200, 1 KB in 74 ms"
     },
     {
       "name": "BOX INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526483685/box-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 1,093 KB in 185 ms"
+      "detail": "HTTP 200, 1,093 KB in 115 ms"
     },
     {
-      "name": "HORMEL FOODS CORP /DE/ filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/index.json",
+      "name": "Marvell Technology, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 33 ms"
+      "detail": "HTTP 200, 1 KB in 73 ms"
     },
     {
-      "name": "HORMEL FOODS CORP /DE/ filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/0000048465-26-000069-index.htm",
+      "name": "Marvell Technology, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 9 KB in 61 ms"
-    },
-    {
-      "name": "HORMEL FOODS CORP /DE/ press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/hrlearningsrelease2026q4.htm",
-      "ok": true,
-      "detail": "HTTP 200, 754 KB in 128 ms"
+      "detail": "HTTP 200, 295 KB in 158 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 124 ms"
+      "detail": "HTTP 200, 3,175 KB in 117 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 149 ms"
+      "detail": "HTTP 200, 4,447 KB in 135 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 127 ms"
+      "detail": "HTTP 200, 2,745 KB in 128 ms"
     },
     {
       "name": "BOX INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001372612.json",
       "ok": true,
-      "detail": "HTTP 200, 2,445 KB in 240 ms"
+      "detail": "HTTP 200, 2,445 KB in 199 ms"
     },
     {
-      "name": "HORMEL FOODS CORP /DE/ company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000048465.json",
+      "name": "Marvell Technology, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001835632.json",
       "ok": true,
-      "detail": "HTTP 200, 3,443 KB in 213 ms"
+      "detail": "HTTP 200, 1,354 KB in 108 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000048465.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001372612.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001835632.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -144,8 +138,7 @@
     "www.sec.gov_Archives_edgar_data_1372612_000119312526483685_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_48465_000004846526000069_0000048465-26-000069-index.htm",
-    "www.sec.gov_Archives_edgar_data_48465_000004846526000069_hrlearningsrelease2026q4.htm",
-    "www.sec.gov_Archives_edgar_data_48465_000004846526000069_index.json"
+    "www.sec.gov_Archives_edgar_data_1835632_000110465926133339_index.json",
+    "www.sec.gov_Archives_edgar_data_1835632_000110465926133339_tm2630963d1_ex99-1.htm"
   ]
 }
