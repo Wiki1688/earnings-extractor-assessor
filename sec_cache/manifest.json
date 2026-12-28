@@ -1,130 +1,137 @@
 {
-  "fetched_at": "2026-12-27T09:00:06+08:00",
+  "fetched_at": "2026-12-28T08:54:12+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-12",
-    "end": "2026-12-26",
+    "start": "2026-12-13",
+    "end": "2026-12-27",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 18,
-  "answered": 17,
+  "requests": 19,
+  "answered": 19,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-12&enddt=2026-12-26",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-13&enddt=2026-12-27",
       "ok": true,
-      "detail": "HTTP 200, 61 KB in 82 ms"
+      "detail": "HTTP 200, 61 KB in 929 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-12&enddt=2026-12-26&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-13&enddt=2026-12-27&from=100",
       "ok": true,
-      "detail": "HTTP 200, 5 KB in 42 ms"
+      "detail": "HTTP 200, 5 KB in 325 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 149 ms"
+      "detail": "HTTP 200, 148 KB in 69 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 108 ms"
+      "detail": "HTTP 200, 1 KB in 77 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 142 ms"
+      "detail": "HTTP 200, 361 KB in 134 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 52 ms"
+      "detail": "HTTP 200, 156 KB in 54 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 81 ms"
+      "detail": "HTTP 200, 2 KB in 76 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 130 ms"
+      "detail": "HTTP 200, 657 KB in 64 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 46 ms"
+      "detail": "HTTP 200, 153 KB in 41 ms"
     },
     {
-      "name": "MAYS J W INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/index.json",
+      "name": "VINCE HOLDING CORP. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579157/000119312526496716/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 163 ms"
+      "detail": "HTTP 200, 1 KB in 134 ms"
     },
     {
-      "name": "MAYS J W INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/mays4730371-ex99i.htm",
+      "name": "VINCE HOLDING CORP. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579157/000119312526496716/vnce-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 5 KB in 130 ms"
+      "detail": "HTTP 200, 656 KB in 54 ms"
     },
     {
-      "name": "SAN JUAN BASIN ROYALTY TRUST filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/index.json",
+      "name": "ARK RESTAURANTS CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 186 ms"
+      "detail": "HTTP 200, 1 KB in 194 ms"
     },
     {
-      "name": "SAN JUAN BASIN ROYALTY TRUST press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/sjt-ex99_1.htm",
+      "name": "ARK RESTAURANTS CORP filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/0000779544-26-000042-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 23 KB in 68 ms"
+      "detail": "HTTP 200, 10 KB in 73 ms"
+    },
+    {
+      "name": "ARK RESTAURANTS CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/a20268-kearningsreleaseex.htm",
+      "ok": true,
+      "detail": "HTTP 200, 130 KB in 47 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 92 ms"
+      "detail": "HTTP 200, 3,175 KB in 627 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 81 ms"
+      "detail": "HTTP 200, 4,447 KB in 486 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 78 ms"
+      "detail": "HTTP 200, 2,745 KB in 447 ms"
     },
     {
-      "name": "MAYS J W INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000054187.json",
+      "name": "VINCE HOLDING CORP. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001579157.json",
       "ok": true,
-      "detail": "HTTP 200, 2,144 KB in 155 ms"
+      "detail": "HTTP 200, 2,076 KB in 234 ms"
     },
     {
-      "name": "SAN JUAN BASIN ROYALTY TRUST company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000319655.json",
-      "ok": false,
-      "detail": "HTTP 404 from data.sec.gov: the address was not found"
+      "name": "ARK RESTAURANTS CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000779544.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,481 KB in 744 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000054187.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000779544.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001579157.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
@@ -133,11 +140,12 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
+    "www.sec.gov_Archives_edgar_data_1579157_000119312526496716_index.json",
+    "www.sec.gov_Archives_edgar_data_1579157_000119312526496716_vnce-ex99_1.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_319655_000119312526502461_index.json",
-    "www.sec.gov_Archives_edgar_data_319655_000119312526502461_sjt-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_54187_000120677426000636_index.json",
-    "www.sec.gov_Archives_edgar_data_54187_000120677426000636_mays4730371-ex99i.htm"
+    "www.sec.gov_Archives_edgar_data_779544_000077954426000042_0000779544-26-000042-index.htm",
+    "www.sec.gov_Archives_edgar_data_779544_000077954426000042_a20268-kearningsreleaseex.htm",
+    "www.sec.gov_Archives_edgar_data_779544_000077954426000042_index.json"
   ]
 }
